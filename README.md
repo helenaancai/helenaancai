@@ -1,8 +1,6 @@
 <h1>About Me</h1>
 
 <table>
-<tr>
-<td width="65%" valign="middle">
 
 🎓 Computer Science student at PUC-PR, Brazil.
 
@@ -14,9 +12,6 @@
 
 - Currently developing my skills in Python, SQL and Machine Learning.
 
-</td>
-
-<td width="35%" align="center">
 
 <img src="./assets/about-me.png" width="320px" />
 
