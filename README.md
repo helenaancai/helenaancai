@@ -1,5 +1,3 @@
-
-
 <h1>About Me</h1>
 
 <table>
@@ -20,11 +18,12 @@
 
 <td width="35%" align="center">
 
-<img src="./assets/about-me.png" width="260px" />
+<img src="./assets/about-me.png" width="320px" />
 
 </td>
 </tr>
 </table>
+
 
 
 ## Technologies & Skills
