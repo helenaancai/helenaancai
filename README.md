@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg" height="40" alt="Power BI"/>
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="40" alt="Power BI"/>
 
 </div>
 
