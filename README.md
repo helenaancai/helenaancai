@@ -1,23 +1,32 @@
 
-<h1>About Me</h1>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:18243B,50:34305C,100:63569B&height=100&section=header&text=ABOUT%20ME&fontSize=35&fontColor=E6E9FF&animation=fadeIn&fontAlignY=55" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img align="right" width="280" src="./assets/about-me.png" />
+
+<p align="left">
 
 🎓 Computer Science student at PUC-PR, Brazil.
 
+<br/><br/>
 
 💻 Interested in Data Analysis, Artificial Intelligence and Machine Learning.
 
+<br/><br/>
 
 🌱 Currently developing my skills in Python, SQL and Machine Learning.
 
-</td>
+</p>
 
-<td width="35%" align="center">
+</div>
 
-<img src="./assets/about-me.png" width="320px" />
+<br clear="right"/>
 
-</td>
-</tr>
-</table>
 
 ## Technologies & Skills
 
