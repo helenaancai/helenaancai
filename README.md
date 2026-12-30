@@ -21,7 +21,6 @@
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
-<img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" />
 
 </div>
 
