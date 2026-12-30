@@ -1,8 +1,7 @@
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:18243B,50:34305C,100:63569B&height=100&section=header&text=ABOUT%20ME&fontSize=35&fontColor=E6E9FF&animation=fadeIn&fontAlignY=55" width="100%" />
-
+  <img src="./assets/banner.png" width="100%" alt="About Me Banner" />
+</div>
 </div>
 
 <div align="center">
