@@ -7,7 +7,7 @@
 
 ## About Me
 
-🎓 Computer Science student at PUC-PR, Brazil.
+🎓 Computer Science student at PUC-PR.
 
 💻 Interested in Data Analysis, Artificial Intelligence and Machine Learning.
 
