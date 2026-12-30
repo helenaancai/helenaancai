@@ -1,25 +1,23 @@
-<h1>About Me</h1>
 
-<table>
+<h1>About Me</h1>
 
 🎓 Computer Science student at PUC-PR, Brazil.
 
-<br/><br/>
 
-- Interested in Data Analysis, Artificial Intelligence and Machine Learning.
+💻 Interested in Data Analysis, Artificial Intelligence and Machine Learning.
 
-<br/><br/>
 
-- Currently developing my skills in Python, SQL and Machine Learning.
+🌱 Currently developing my skills in Python, SQL and Machine Learning.
 
+</td>
+
+<td width="35%" align="center">
 
 <img src="./assets/about-me.png" width="320px" />
 
 </td>
 </tr>
 </table>
-
-
 
 ## Technologies & Skills
 
