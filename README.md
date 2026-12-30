@@ -18,12 +18,13 @@
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg" height="40" alt="Power BI"/>
 
 </div>
 
 - **Python** — Machine Learning and Data Analysis
 - **SQL** — Database fundamentals
-
+- **Power BI** — Data Visualization and Business Intelligence
 ---
 
 ## Featured Project
