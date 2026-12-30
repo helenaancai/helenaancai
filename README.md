@@ -1,14 +1,8 @@
 
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="About Me Banner" />
+  <img src="./assets/Banner.png" width="100%" alt="About Me Banner" />
 </div>
 </div>
-
-<div align="center">
-
-<img align="right" width="280" src="./assets/about-me.png" />
-
-<p align="left">
 
 🎓 Computer Science student at PUC-PR, Brazil.
 
