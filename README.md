@@ -6,7 +6,7 @@
 
 # Hi, I'm Helena! 👋
 
-🎓 Computer Science student at PUC-PR, Brazil.
+🎓 Computer Science student at PUC-PR.
 
 💻 Interested in Data Analysis, Artificial Intelligence and Machine Learning.
 
@@ -15,15 +15,28 @@
 ## Technologies & Skills
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
+ <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="48" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
-<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="48" />
+**Python** — Machine Learning and Data Analysis
 
-- **Python** — Machine Learning and Data Analysis
-- **SQL** — Database fundamentals
-- **Power BI** — Data Visualization and Business Intelligence
+**SQL** — Database fundamentals
+
+**Power BI** — Data Visualization and Business Intelligence
+
 ---
+
+## Featured Project
+
+### Model-Monitor
+
+A machine learning monitoring dashboard designed to detect anomalies in performance metrics using the Isolation Forest algorithm.
+
+---
+
+## Currently Exploring
 
 ## Featured Project
 
