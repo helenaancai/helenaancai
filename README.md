@@ -1,4 +1,50 @@
-## Hi there 👋
+
+<div align="center">
+
+<img src="assets/about-me.png" width="100%" />
+
+</div>
+
+## About Me
+
+🎓 Computer Science student at PUC-PR, Brazil.
+
+💻 Interested in Data Analysis, Artificial Intelligence and Machine Learning.
+
+🌱 Currently developing my skills in Python, SQL and Machine Learning.
+
+---
+
+## Technologies & Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" />
+
+</div>
+
+- **Python** — Machine Learning and Data Analysis
+- **SQL** — Database fundamentals
+
+---
+
+## Featured Project
+
+### Model-Monitor
+
+A machine learning monitoring dashboard designed to detect anomalies in performance metrics using the Isolation Forest algorithm.
+
+---
+
+## Currently Exploring
+
+- Data Analysis
+- Machine Learning
+- Artificial Intelligence
+- Database Management
+
 
 <!--
 **helenaancai/helenaancai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
