@@ -4,22 +4,13 @@
 </div>
 </div>
 
-🎓 Computer Science student at PUC-PR, Brazil.
+# Hi, I'm Helena! 👋
 
-<br/><br/>
+🎓 Computer Science student at PUC-PR, Brazil.
 
 💻 Interested in Data Analysis, Artificial Intelligence and Machine Learning.
 
-<br/><br/>
-
 🌱 Currently developing my skills in Python, SQL and Machine Learning.
-
-</p>
-
-</div>
-
-<br clear="right"/>
-
 
 ## Technologies & Skills
 
