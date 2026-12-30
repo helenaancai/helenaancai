@@ -18,9 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="40" alt="Power BI"/>
-
-</div>
+<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="48" />
 
 - **Python** — Machine Learning and Data Analysis
 - **SQL** — Database fundamentals
